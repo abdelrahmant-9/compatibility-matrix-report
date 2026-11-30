@@ -1,0 +1,34 @@
+dimension,segment,share_percent,source,period
+platform,Mobile,59.90,https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet,Oct 2026
+platform,Desktop,38.51,https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet,Oct 2026
+platform,Tablet,1.59,https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet,Oct 2026
+mobile_browser,Chrome,70.37,https://gs.statcounter.com/browser-market-share/mobile/worldwide,Oct 2026
+mobile_browser,Safari,21.91,https://gs.statcounter.com/browser-market-share/mobile/worldwide,Oct 2026
+mobile_browser,Samsung Internet,3.16,https://gs.statcounter.com/browser-market-share/mobile/worldwide,Oct 2026
+mobile_browser,Opera,1.88,https://gs.statcounter.com/browser-market-share/mobile/worldwide,Oct 2026
+mobile_browser,UC Browser,0.94,https://gs.statcounter.com/browser-market-share/mobile/worldwide,Oct 2026
+mobile_browser,Firefox,0.61,https://gs.statcounter.com/browser-market-share/mobile/worldwide,Oct 2026
+desktop_browser,Chrome,66.98,https://gs.statcounter.com/browser-market-share/desktop/worldwide,Oct 2026
+desktop_browser,Edge,13.24,https://gs.statcounter.com/browser-market-share/desktop/worldwide,Oct 2026
+desktop_browser,Safari,7.83,https://gs.statcounter.com/browser-market-share/desktop/worldwide,Oct 2026
+desktop_browser,Firefox,5.72,https://gs.statcounter.com/browser-market-share/desktop/worldwide,Oct 2026
+desktop_browser,Opera,2.65,https://gs.statcounter.com/browser-market-share/desktop/worldwide,Oct 2026
+desktop_browser,Brave,1.01,https://gs.statcounter.com/browser-market-share/desktop/worldwide,Oct 2026
+tablet_browser,Chrome,54.77,https://gs.statcounter.com/browser-market-share/tablet/worldwide,Oct 2026
+tablet_browser,Safari,28.51,https://gs.statcounter.com/browser-market-share/tablet/worldwide,Oct 2026
+tablet_browser,Android,12.24,https://gs.statcounter.com/browser-market-share/tablet/worldwide,Oct 2026
+tablet_browser,Samsung Internet,1.47,https://gs.statcounter.com/browser-market-share/tablet/worldwide,Oct 2026
+tablet_browser,Opera,1.15,https://gs.statcounter.com/browser-market-share/tablet/worldwide,Oct 2026
+tablet_browser,Edge,0.99,https://gs.statcounter.com/browser-market-share/tablet/worldwide,Oct 2026
+mobile_resolution,414x896,12.67,https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide,Oct 2026
+mobile_resolution,360x800,8.57,https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide,Oct 2026
+mobile_resolution,384x832,7.24,https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide,Oct 2026
+mobile_resolution,390x844,5.33,https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide,Oct 2026
+mobile_resolution,393x873,4.43,https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide,Oct 2026
+mobile_resolution,360x780,3.31,https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide,Oct 2026
+desktop_resolution,1920x1080,27.82,https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide,Oct 2026
+desktop_resolution,1536x864,9.13,https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide,Oct 2026
+desktop_resolution,800x600,8.85,https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide,Oct 2026
+desktop_resolution,1366x768,7.48,https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide,Oct 2026
+desktop_resolution,1280x720,4.44,https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide,Oct 2026
+desktop_resolution,2560x1440,3.79,https://gs.statcounter.com/screen-resolution-stats/desktop/worldwide,Oct 2026

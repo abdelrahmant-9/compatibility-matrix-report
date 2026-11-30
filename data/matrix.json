@@ -1,0 +1,27 @@
+{
+  "site": "https://automationexercise.com",
+  "trafficWeights": {
+    "_how": "weight = platform share x share of browsers on that engine inside the platform (StatCounter, Oct 2026). Chrome, Edge, Samsung Internet, Opera, Brave and Android browser = Chromium. Safari = WebKit. Firefox = Gecko.",
+    "mobile-chromium": 45.17,
+    "mobile-webkit": 13.12,
+    "desktop-chromium": 32.30,
+    "desktop-webkit": 3.02,
+    "desktop-gecko": 2.20,
+    "tablet-chromium": 1.12
+  },
+  "cells": [
+    { "id": "C01", "engine": "chromium", "platform": "mobile",  "width": 360,  "height": 800,  "dpr": 3, "mode": "normal",  "weightKey": "mobile-chromium",  "label": "Android Chrome, 360x800" },
+    { "id": "C02", "engine": "chromium", "platform": "mobile",  "width": 384,  "height": 832,  "dpr": 3, "mode": "normal",  "weightKey": "mobile-chromium",  "label": "Android Chrome, 384x832" },
+    { "id": "C03", "engine": "webkit",   "platform": "mobile",  "width": 414,  "height": 896,  "dpr": 2, "mode": "normal",  "weightKey": "mobile-webkit",    "label": "iPhone Safari, 414x896" },
+    { "id": "C04", "engine": "webkit",   "platform": "mobile",  "width": 390,  "height": 844,  "dpr": 3, "mode": "normal",  "weightKey": "mobile-webkit",    "label": "iPhone Safari, 390x844" },
+    { "id": "C05", "engine": "chromium", "platform": "tablet",  "width": 768,  "height": 1024, "dpr": 2, "mode": "normal",  "weightKey": "tablet-chromium",  "label": "Android tablet Chrome, 768x1024" },
+    { "id": "C06", "engine": "chromium", "platform": "desktop", "width": 1920, "height": 1080, "dpr": 1, "mode": "normal",  "weightKey": "desktop-chromium", "label": "Chrome / Edge, 1920x1080" },
+    { "id": "C07", "engine": "chromium", "platform": "desktop", "width": 1536, "height": 864,  "dpr": 1.25, "mode": "normal", "weightKey": "desktop-chromium", "label": "Chrome / Edge laptop, 1536x864" },
+    { "id": "C08", "engine": "chromium", "platform": "desktop", "width": 1366, "height": 768,  "dpr": 1, "mode": "normal",  "weightKey": "desktop-chromium", "label": "Chrome / Edge, 1366x768" },
+    { "id": "C09", "engine": "webkit",   "platform": "desktop", "width": 1440, "height": 900,  "dpr": 2, "mode": "normal",  "weightKey": "desktop-webkit",   "label": "Mac Safari, 1440x900" },
+    { "id": "C10", "engine": "firefox",  "platform": "desktop", "width": 1920, "height": 1080, "dpr": 1, "mode": "normal",  "weightKey": "desktop-gecko",    "label": "Firefox, 1920x1080" },
+    { "id": "C11", "engine": "chromium", "platform": "desktop", "width": 1280, "height": 720,  "dpr": 1, "mode": "zoom200", "weightKey": "desktop-chromium", "label": "Chrome, 1280x720 at 200% page zoom" },
+    { "id": "C12", "engine": "chromium", "platform": "desktop", "width": 1366, "height": 768,  "dpr": 1, "mode": "text200", "weightKey": "desktop-chromium", "label": "Chrome, 1366x768 with 200% text" },
+    { "id": "C13", "engine": "chromium", "platform": "mobile",  "width": 360,  "height": 800,  "dpr": 3, "mode": "text200", "weightKey": "mobile-chromium",  "label": "Android Chrome, 360x800 with 200% text" }
+  ]
+}
