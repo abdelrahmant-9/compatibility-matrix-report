@@ -1,0 +1,1325 @@
+{
+  "runAt" : "2026-11-30T16:18:07.323484Z",
+  "cells" : [ {
+    "id" : "C01",
+    "engine" : "chromium",
+    "platform" : "mobile",
+    "width" : 360,
+    "height" : 800,
+    "dpr" : 3.0,
+    "mode" : "normal",
+    "weightKey" : "mobile-chromium",
+    "label" : "Android Chrome, 360x800",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C01/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 14,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C01/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C01/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C01/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C01/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C01/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ "div#cart_info \"Item Description Price Quantity Total Bl\"" ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    } ]
+  }, {
+    "id" : "C02",
+    "engine" : "chromium",
+    "platform" : "mobile",
+    "width" : 384,
+    "height" : 832,
+    "dpr" : 3.0,
+    "mode" : "normal",
+    "weightKey" : "mobile-chromium",
+    "label" : "Android Chrome, 384x832",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C02/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 384,
+        "pageWidth" : 384,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 14,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C02/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 384,
+        "pageWidth" : 384,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C02/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 384,
+        "pageWidth" : 384,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C02/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 384,
+        "pageWidth" : 384,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C02/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 384,
+        "pageWidth" : 384,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C02/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 384,
+        "pageWidth" : 384,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ "div#cart_info \"Item Description Price Quantity Total Bl\"" ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    } ]
+  }, {
+    "id" : "C03",
+    "engine" : "webkit",
+    "platform" : "mobile",
+    "width" : 414,
+    "height" : 896,
+    "dpr" : 2.0,
+    "mode" : "normal",
+    "weightKey" : "mobile-webkit",
+    "label" : "iPhone Safari, 414x896",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C03/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 414,
+        "pageWidth" : 414,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 14,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C03/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 414,
+        "pageWidth" : 414,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C03/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 414,
+        "pageWidth" : 414,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C03/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 414,
+        "pageWidth" : 414,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C03/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 414,
+        "pageWidth" : 414,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C03/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 414,
+        "pageWidth" : 414,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ "div#cart_info \"Item Description Price Quantity Total Bl\"" ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    } ]
+  }, {
+    "id" : "C04",
+    "engine" : "webkit",
+    "platform" : "mobile",
+    "width" : 390,
+    "height" : 844,
+    "dpr" : 3.0,
+    "mode" : "normal",
+    "weightKey" : "mobile-webkit",
+    "label" : "iPhone Safari, 390x844",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C04/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 390,
+        "pageWidth" : 390,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 14,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C04/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 390,
+        "pageWidth" : 390,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C04/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 390,
+        "pageWidth" : 390,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C04/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 390,
+        "pageWidth" : 390,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C04/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 390,
+        "pageWidth" : 390,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C04/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 390,
+        "pageWidth" : 390,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ "div#cart_info \"Item Description Price Quantity Total Bl\"" ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    } ]
+  }, {
+    "id" : "C05",
+    "engine" : "chromium",
+    "platform" : "tablet",
+    "width" : 768,
+    "height" : 1024,
+    "dpr" : 2.0,
+    "mode" : "normal",
+    "weightKey" : "tablet-chromium",
+    "label" : "Android tablet Chrome, 768x1024",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C05/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 768,
+        "pageWidth" : 768,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 16,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C05/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 768,
+        "pageWidth" : 768,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C05/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 768,
+        "pageWidth" : 768,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C05/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 768,
+        "pageWidth" : 768,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 12,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C05/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 768,
+        "pageWidth" : 768,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C05/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 768,
+        "pageWidth" : 774,
+        "overflowPx" : 6,
+        "sticking" : [ "div.container \"Proceed To Checkout\" (right edge at 774px)" ],
+        "clipped" : [ ],
+        "smallTargets" : 13,
+        "smallTargetSamples" : [ "a 263x16", "a \"Home\" 57x20", "a \" Products\" 79x21", "a \"Cart\" 47x20", "a \"Signup / Login\" 107x20", "a \"Test Cases\" 89x20" ]
+      }
+    } ]
+  }, {
+    "id" : "C06",
+    "engine" : "chromium",
+    "platform" : "desktop",
+    "width" : 1920,
+    "height" : 1080,
+    "dpr" : 1.0,
+    "mode" : "normal",
+    "weightKey" : "desktop-chromium",
+    "label" : "Chrome / Edge, 1920x1080",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C06/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 1920,
+        "pageWidth" : 1920,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C06/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 1920,
+        "pageWidth" : 1920,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C06/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 1920,
+        "pageWidth" : 1920,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C06/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 1920,
+        "pageWidth" : 1920,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C06/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1920,
+        "pageWidth" : 1920,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C06/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1920,
+        "pageWidth" : 1920,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    } ]
+  }, {
+    "id" : "C07",
+    "engine" : "chromium",
+    "platform" : "desktop",
+    "width" : 1536,
+    "height" : 864,
+    "dpr" : 1.25,
+    "mode" : "normal",
+    "weightKey" : "desktop-chromium",
+    "label" : "Chrome / Edge laptop, 1536x864",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C07/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 1536,
+        "pageWidth" : 1536,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C07/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 1536,
+        "pageWidth" : 1536,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C07/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 1536,
+        "pageWidth" : 1536,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C07/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 1536,
+        "pageWidth" : 1536,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C07/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1536,
+        "pageWidth" : 1536,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C07/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1536,
+        "pageWidth" : 1536,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    } ]
+  }, {
+    "id" : "C08",
+    "engine" : "chromium",
+    "platform" : "desktop",
+    "width" : 1366,
+    "height" : 768,
+    "dpr" : 1.0,
+    "mode" : "normal",
+    "weightKey" : "desktop-chromium",
+    "label" : "Chrome / Edge, 1366x768",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C08/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C08/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C08/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C08/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C08/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C08/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    } ]
+  }, {
+    "id" : "C09",
+    "engine" : "webkit",
+    "platform" : "desktop",
+    "width" : 1440,
+    "height" : 900,
+    "dpr" : 2.0,
+    "mode" : "normal",
+    "weightKey" : "desktop-webkit",
+    "label" : "Mac Safari, 1440x900",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C09/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 1440,
+        "pageWidth" : 1440,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C09/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 1440,
+        "pageWidth" : 1440,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C09/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 1440,
+        "pageWidth" : 1440,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C09/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 1440,
+        "pageWidth" : 1440,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C09/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1440,
+        "pageWidth" : 1440,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C09/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1440,
+        "pageWidth" : 1440,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    } ]
+  }, {
+    "id" : "C10",
+    "engine" : "firefox",
+    "platform" : "desktop",
+    "width" : 1920,
+    "height" : 1080,
+    "dpr" : 1.0,
+    "mode" : "normal",
+    "weightKey" : "desktop-gecko",
+    "label" : "Firefox, 1920x1080",
+    "blocked" : true,
+    "blockedReason" : "firefox did not launch: Could not find profile folder.",
+    "steps" : [ ]
+  }, {
+    "id" : "C11",
+    "engine" : "chromium",
+    "platform" : "desktop",
+    "width" : 1280,
+    "height" : 720,
+    "dpr" : 1.0,
+    "mode" : "zoom200",
+    "weightKey" : "desktop-chromium",
+    "label" : "Chrome, 1280x720 at 200% page zoom",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C11/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 640,
+        "pageWidth" : 640,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C11/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 640,
+        "pageWidth" : 640,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C11/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 640,
+        "pageWidth" : 640,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C11/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 640,
+        "pageWidth" : 640,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C11/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 640,
+        "pageWidth" : 640,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C11/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 640,
+        "pageWidth" : 640,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ "div#cart_info \"Item Description Price Quantity Total Bl\"" ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    } ]
+  }, {
+    "id" : "C12",
+    "engine" : "chromium",
+    "platform" : "desktop",
+    "width" : 1366,
+    "height" : 768,
+    "dpr" : 1.0,
+    "mode" : "text200",
+    "weightKey" : "desktop-chromium",
+    "label" : "Chrome, 1366x768 with 200% text",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C12/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C12/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C12/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C12/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C12/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C12/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 1366,
+        "pageWidth" : 1366,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    } ]
+  }, {
+    "id" : "C13",
+    "engine" : "chromium",
+    "platform" : "mobile",
+    "width" : 360,
+    "height" : 800,
+    "dpr" : 3.0,
+    "mode" : "text200",
+    "weightKey" : "mobile-chromium",
+    "label" : "Android Chrome, 360x800 with 200% text",
+    "blocked" : false,
+    "blockedReason" : null,
+    "steps" : [ {
+      "id" : "S1-home",
+      "name" : "Open home page",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C13/S1-home.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ "div.carousel-inner \"AutomationExercise Full-Fledged practice\"" ],
+        "smallTargets" : 6,
+        "smallTargetSamples" : [ "a 263x21", "a.test_cases_list \"Test Cases\" 165x21", "a.apis_list \"APIs list for practice\" 273x21", "a \"WOMEN\" 74x21", "a \"MEN\" 42x21", "a \"KIDS\" 44x21" ]
+      }
+    }, {
+      "id" : "S2-products",
+      "name" : "Go to Products from the menu",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C13/S2-products.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S3-search",
+      "name" : "Search for \"top\"",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C13/S3-search.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S4-product",
+      "name" : "Open the first product",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C13/S4-product.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S5-add-to-cart",
+      "name" : "Add to cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C13/S5-add-to-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    }, {
+      "id" : "S6-cart",
+      "name" : "Open the cart",
+      "status" : "pass",
+      "error" : null,
+      "notes" : [ ],
+      "screenshot" : "results/C13/S6-cart.jpg",
+      "checks" : {
+        "viewportWidth" : 360,
+        "pageWidth" : 360,
+        "overflowPx" : 0,
+        "sticking" : [ ],
+        "clipped" : [ "div#cart_info \"Item Description Price Quantity Total Bl\"" ],
+        "smallTargets" : 0,
+        "smallTargetSamples" : [ ]
+      }
+    } ]
+  } ]
+}
