@@ -1,0 +1,12 @@
+id,type,title,cells,segments,exposure_pct,severity,severity_weight,score
+D01,layout,Cart table cut off on phones; Total and delete hidden,C01 C02 C03 C04,mobile-chromium mobile-webkit,58.29,High,3,174.87
+D02,layout,Scroll-to-top button covers content and review Submit on phones,C01 C02 C03 C04,mobile-chromium mobile-webkit,58.29,Medium,2,116.58
+D03,layout,Menu links under 24x24 px on touch screens (WCAG 2.5.8),C01 C02 C03 C04 C05,mobile-chromium mobile-webkit tablet-chromium,59.41,Low,1,59.41
+D04,layout,Cart page 6 px horizontal overflow on tablet,C05,tablet-chromium,1.12,Low,1,1.12
+A01,accessibility,Hero heading cut off at 200% text,C12 C13,desktop-chromium mobile-chromium,77.47,Medium,2,154.94
+A03,accessibility,Cart shows 2 of 5 columns at 200% text on mobile,C13,mobile-chromium,45.17,High,3,135.51
+A05,accessibility,Scroll-to-top button covers text at 200% text,C13,mobile-chromium,45.17,Medium,2,90.34
+A02,accessibility,Quantity value does not fit its box at 200% text,C12,desktop-chromium,32.30,Medium,2,64.60
+A04,accessibility,Search placeholder cut and button misaligned at 200% text,C13,mobile-chromium,45.17,Low,1,45.17
+A06,accessibility,Subscription email placeholder cut at 200% text,C13,mobile-chromium,45.17,Low,1,45.17
+A07,accessibility,Menu links still under 24 px at 200% text,C13,mobile-chromium,45.17,Low,1,45.17
